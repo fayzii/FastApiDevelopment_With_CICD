@@ -1,0 +1,16 @@
+1.Creating a python virtual environment
+py -3 -m venv [virtual_environment_name]
+py -3 -m venv FastAPIDevelopment 
+
+After that go to View --> Commnad Palette --> Search "Python Interpreter" then select the even you created
+
+2.Activating the venv in Command Line:
+Type .\FastAPIDevelopment\Scripts\activate
+
+If virutal environment is not activating on power shell terminal then use this commnad and try again 
+
+Set-ExecutionPolicy Unrestricted -Scope Process
+
+Running FastAPI Application:
+uvicorn main:app [the file name:the app name used in python code to initiate FastAPI Object]
+uvicorn main:app --reload
